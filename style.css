@@ -44,9 +44,16 @@ li {
     padding: 0px;
 }
 .symbolic-item {
+    border-bottom: 1px solid #999;
+    padding: 2px 0px;
+}
+.symbolic-row {
     display: flex;
     align-items: center;
     gap: 8px;
+    width: 100%;
+    margin: 0px;
+    border: none;
 }
 .symbolic-proposition {
     flex: 1;

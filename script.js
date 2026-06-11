@@ -109,6 +109,9 @@ addSymbolicBtn.addEventListener('click', function() {
     let li = document.createElement('li');
     li.className = 'symbolic-item';
 
+    let row = document.createElement('div');
+    row.className = 'symbolic-row';
+
     let propositionSpan = document.createElement('span');
     propositionSpan.className = 'symbolic-proposition';
     propositionSpan.textContent = proposition;
@@ -127,9 +130,10 @@ addSymbolicBtn.addEventListener('click', function() {
         symbolicList.removeChild(li);
     });
 
-    li.appendChild(propositionSpan);
-    li.appendChild(justificationSpan);
-    li.appendChild(btn);
+    row.appendChild(propositionSpan);
+    row.appendChild(justificationSpan);
+    row.appendChild(btn);
+    li.appendChild(row);
     symbolicList.appendChild(li);
 
     newSymbolic.value = '';
