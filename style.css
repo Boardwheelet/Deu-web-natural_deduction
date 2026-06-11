@@ -1,6 +1,16 @@
 body {
 	font-family: 'Malgun Gothic', Verdana, Geneva, Arial, Helvetica, sans-serif;
 	font-size:11pt;
+    background-color: #eef7ff;
+    margin: 0;
+    padding: 30px;
+}
+.container {
+    width: 900px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #ddd;
 }
 textarea {
     width: 800px;
@@ -9,7 +19,7 @@ textarea {
     padding: 5px;
 }
 input {
-    width:800px;
+    width: 745px;
     margin: 10px;
     padding: 5px;
 }
